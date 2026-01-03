@@ -781,7 +781,7 @@ class SyncTab(QWidget):
         self.token_edit = QLineEdit()
         self.token_edit.setEchoMode(QLineEdit.EchoMode.Password)
 
-        self.save_btn = QPushButton("Authorize & Sync")
+        self.save_btn = QPushButton("Authorize")
         self.save_btn.clicked.connect(self.authorize)
 
         self.manual_sync_btn = QPushButton("Manual Sync")

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Book Tracker
+Comment=Reading tracker application
+Exec=full_path/BookTracker/launcher.sh
+Icon=full_path/BookTracker/assets/icon.png
+Terminal=false
+Categories=Office;
+StartupNotify=true
+
